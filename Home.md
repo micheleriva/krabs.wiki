@@ -22,7 +22,6 @@ Create a new file called `index.js` inside the root of your project and fill it 
 const express = require('express');
 const next = require('next');
 const krabs = require('krabs').default;
-const krabs = require('./src/index');
 const dev = process.env.NODE_ENV !== 'production';
 const app = next({ dev });
 
