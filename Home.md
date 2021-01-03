@@ -109,4 +109,4 @@ node index.js
 
 going to http://local.website-1.com, http://local.website-2.com, http://local.website-3.com, you should see the content of your different `index.js` files!*
 
-* Remember to map those addresses in your hosts file!
+*Remember to map those addresses in your hosts file!
